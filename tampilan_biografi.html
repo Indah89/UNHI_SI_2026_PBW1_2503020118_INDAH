@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Website Saya</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .carousel-item {
+            height: 400px;
+            background-color: #0f7ee0;
+            color: rgb(85, 35, 35);
+        }
+
+        .carousel-item .content {
+            height: 100%;
+        }
+
+        .circle {
+            width: 120px;
+            height: 120px;
+            background-color: #6c757d;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">IndahCahyani.com<class="com"></class=></a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-3">
+                <li class="nav-item"><a class="nav-link active" href="#">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Biografi Saya</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Kontak</a></li>
+            </ul>
+
+            <form class="d-flex ms-auto">
+                <input class="form-control me-2" type="Cari" placeholder="Cari">
+                <button class="btn btn-success">Cari</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<!-- Carousel -->
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner text-center">
+
+        <div class="carousel-item active">
+            <div class="d-flex flex-column justify-content-center align-items-center content">
+                <h1>SELAMAT DATANG</h1>
+                <p>Website ini untuk kamu yang mau tau lebih lanjut tentang saya</p>
+                <button class="btn btn-primary">Pelajari Lebih Lanjut</button>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <div class="d-flex flex-column justify-content-center align-items-center content">
+                <h1>HALO!</h1>
+                <p>Kamu akan lebih tau tentang saya disini</p>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <div class="d-flex flex-column justify-content-center align-items-center content">
+                <h1>TERIMA KASIH</h1>
+                <p>Sudah mengunjungi website saya</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!-- Content Section -->
+<div class="container text-center my-5">
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="circle"></div>
+            <h4>PRESTASI</h4>
+            <p>Saya pernah mengikuti lomba ngwacen aksara bali.</p>
+            <button class="btn btn-secondary btn-sm">klik disini</button>
+        </div>
+
+        <div class="col-md-4">
+            <div class="circle"></div>
+            <h4>HOBI</h4>
+            <p>Hobi saya adalah memasak masakan yang bisa di masak.</p>
+            <button class="btn btn-secondary btn-sm">klik disini</button>
+        </div>
+
+        <div class="col-md-4">
+            <div class="circle"></div>
+            <h4>MINAT</h4>
+            <p>Saya berminat untuk menjadi content creator</p>
+            <button class="btn btn-secondary btn-sm">klik disini</button>
+        </div>
+
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3">
+    <p>© 2026 Indah Cahyani - All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
